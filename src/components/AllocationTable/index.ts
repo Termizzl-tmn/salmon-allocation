@@ -1,0 +1,1 @@
+export { AllocationTable } from './AllocationTable';
