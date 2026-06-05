@@ -6,6 +6,7 @@ import { StockPanel } from './components/StockPanel';
 import { FilterBar } from './components/FilterBar';
 import { AllocationTable } from './components/AllocationTable';
 import { CreditWarningBanner } from './components/CreditWarningBanner';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 function App() {
   const initialize = useAllocationStore((s) => s.initialize);
@@ -35,6 +36,7 @@ function App() {
         {/* Main table */}
         <AllocationTable />
       </main>
+      <SpeedInsights />
     </div>
   );
 }
